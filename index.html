@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#244a3b" />
+  <title>Bếp Nhà AI – Trợ lý nhà bếp gia đình</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="Bếp Nhà AI - Trang chủ">
+        <span class="brand-mark">♨</span><span><strong>Bếp Nhà AI</strong><small>Căn bếp nhỏ, niềm vui lớn</small></span>
+      </a>
+      <div class="workspace"><span class="workspace-avatar">N</span><span><b>Gia đình Nhà Mình</b><small>Không gian gia đình</small></span><span class="chevron">⌄</span></div>
+      <nav class="main-nav" aria-label="Điều hướng chính">
+        <p class="nav-label">KHÔNG GIAN BẾP</p>
+        <button class="nav-item active" data-page="home"><span>⌂</span>Tổng quan</button>
+        <button class="nav-item" data-page="kitchen"><span>▦</span>Kho thực phẩm <em id="nav-stock-count">0</em></button>
+        <button class="nav-item" data-page="chef"><span>♨</span>AI Chef</button>
+        <button class="nav-item" data-page="planner"><span>▦</span>Thực đơn</button>
+        <button class="nav-item" data-page="shopping"><span>🛒</span>Danh sách mua sắm <em id="nav-shopping-count">0</em></button>
+        <p class="nav-label family-label">GIA ĐÌNH</p>
+        <button class="nav-item" data-page="family"><span>♧</span>Thành viên & hồ sơ</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="help-card"><span>✿</span><b>Mẹo nhỏ cho căn bếp</b><p>Kiểm tra thực phẩm định kỳ giúp gia đình hạn chế lãng phí.</p></div><div class="user-mini"><span class="user-avatar">A</span><span><b>Anh Minh</b><small>Quản lý gia đình · Demo</small></span><button id="switch-user" title="Đổi thành viên demo">⇄</button></div></div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="mobile-menu" aria-label="Mở menu">☰</button><div class="breadcrumb">Bếp Nhà AI <span>/</span> <b id="current-section">Tổng quan</b></div><div class="top-actions"><span class="sync-status"><i></i> Dữ liệu demo trên thiết bị</span><button class="icon-button" id="profile-shortcut" title="Hồ sơ gia đình">♙</button></div></header>
+      <div class="page-wrap" id="page-content"></div>
+      <footer>© 2026 Bếp Nhà AI <span>•</span> Trợ lý nhỏ cho căn bếp gia đình</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <dialog id="modal" class="modal"><div id="modal-content"></div></dialog>
+  <script src="app.js" defer></script>
+</body>
+</html>
